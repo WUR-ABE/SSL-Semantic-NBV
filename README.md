@@ -76,7 +76,7 @@ python3 -c "import torch, pytorch3d, torch_scatter, open3d, pfrl, rospy; assert 
 ### 4. Download the data
 
 Large files are not stored in git. Download `simulation.zip`, `real_world.zip` and `checkpoints.zip`
-(about 8 GB) from 4TU.ResearchData: https://doi.org/10.4121/a4ad11c3-ef7f-4ff3-b841-df478109fc04
+(about 8 GB) from 4TU.ResearchData: https://doi.org/10.4121/e3a3990d-ba37-4022-98c0-b53007cb4e6c
 
 Unzip them into `~/nbv_data/`:
 
